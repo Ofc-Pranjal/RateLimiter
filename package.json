@@ -1,0 +1,24 @@
+{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "description": "Express.js memory-efficient rate limiting middleware",
+  "main": "rateLimiter.js",
+  "scripts": {
+    "start": "node example.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "rate-limit",
+    "middleware",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
